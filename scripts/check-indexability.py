@@ -42,6 +42,13 @@ for url in urls:
             local = local / 'index.html'
         if not local.is_file():
             errors.append(f'{url}: broken link {href}')
+    for src in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', html, re.I):
+        target = urlsplit(urljoin(url, src))
+        if target.netloc != urlsplit(BASE).netloc:
+            continue
+        local = ROOT / unquote(target.path).lstrip('/')
+        if not local.is_file():
+            errors.append(f'{url}: missing image {src}')
     if args.live:
         try:
             with urlopen(Request(url, headers={'User-Agent': 'ShieldBrain-Indexability-Check/1.0'}), timeout=25) as response:
