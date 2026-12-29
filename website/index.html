@@ -1,183 +1,320 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ShieldBrain – Reels Counter &amp; Shorts Blocker for Android</title>
-<meta name="description" content="ShieldBrain counts every Reel, Short and TikTok you scroll, then blocks the short-video feed on Instagram, YouTube, TikTok, Facebook and Snapchat — without blocking the whole app. Free, 100% private, Android.">
-<link rel="canonical" href="https://shieldbrain-app.lunarforge.dev/index.html">
-<link rel="icon" type="image/png" href="images/shieldbrain-app-icon.png">
-<link rel="apple-touch-icon" href="images/shieldbrain-app-icon.png">
-<link rel="stylesheet" href="css/landing.css">
-<link rel="preload" as="image" href="images/shieldbrain-reels-counter-dashboard.png">
-<meta name="theme-color" content="#000000">
-
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ShieldBrain">
-<meta property="og:title" content="ShieldBrain – Reels Counter &amp; Shorts Blocker for Android">
-<meta property="og:description" content="Count every Reel, Short and TikTok you scroll — then block the endless feed on Instagram, YouTube, TikTok, Facebook and Snapchat without blocking the whole app.">
-<meta property="og:url" content="https://shieldbrain-app.lunarforge.dev/">
-<meta property="og:image" content="https://shieldbrain-app.lunarforge.dev/images/shieldbrain-reels-counter-dashboard.png">
-<meta property="og:image:alt" content="ShieldBrain app dashboard showing 38 reels scrolled today, about 49 minutes of the day">
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ShieldBrain – Reels Counter &amp; Shorts Blocker for Android">
-<meta name="twitter:description" content="See how many Reels and Shorts you really scroll — then block the feed, not the app. 100% private, on-device.">
-<meta name="twitter:image" content="https://shieldbrain-app.lunarforge.dev/images/shieldbrain-reels-counter-dashboard.png">
-
-<!-- Structured data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://shieldbrain-app.lunarforge.dev/#organization",
-      "name": "LunarForge Labs",
-      "url": "https://shieldbrain-app.lunarforge.dev/",
-      "logo": "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-app-icon.png",
-      "email": "shieldbrain.app@gmail.com"
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://shieldbrain-app.lunarforge.dev/#website",
-      "url": "https://shieldbrain-app.lunarforge.dev/",
-      "name": "ShieldBrain",
-      "publisher": { "@id": "https://shieldbrain-app.lunarforge.dev/#organization" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://shieldbrain-app.lunarforge.dev/#webpage",
-      "url": "https://shieldbrain-app.lunarforge.dev/",
-      "name": "ShieldBrain – Reels Counter & Shorts Blocker for Android",
-      "isPartOf": { "@id": "https://shieldbrain-app.lunarforge.dev/#website" },
-      "about": { "@id": "https://shieldbrain-app.lunarforge.dev/#app" },
-      "primaryImageOfPage": "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-reels-counter-dashboard.png",
-      "inLanguage": "en"
-    },
-    {
-      "@type": ["SoftwareApplication", "MobileApplication"],
-      "@id": "https://shieldbrain-app.lunarforge.dev/#app",
-      "name": "ShieldBrain – Reels Counter & Shorts Blocker",
-      "operatingSystem": "Android",
-      "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Digital wellbeing / screen-time app",
-      "description": "ShieldBrain is an Android app that counts every Instagram Reel, YouTube Short, TikTok, Facebook Reel and Snapchat Spotlight video you scroll through, and blocks the short-video feed on each platform without blocking the whole app. It works 100% on-device with no account and no data collection.",
-      "image": "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-app-icon.png",
-      "screenshot": [
-        "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-reels-counter-dashboard.png",
-        "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-weekly-trends-chart.png",
-        "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-brain-report-card.png"
-      ],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "author": { "@id": "https://shieldbrain-app.lunarforge.dev/#organization" },
-      "url": "https://shieldbrain-app.lunarforge.dev/",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain",
-      "releaseNotes": "Available on Google Play.",
-      "featureList": [
-        "Reels counter: live daily and lifetime count of Reels, Shorts and TikToks scrolled",
-        "Shorts blocker: blocks the short-video feed only, not the whole app",
-        "Supports Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight",
-        "Per-app scroll breakdown and weekly/monthly trends",
-        "Shareable weekly Brain Report Card",
-        "100% on-device, no account, no ads, no data collection"
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://shieldbrain-app.lunarforge.dev/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is ShieldBrain?",
-          "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is a free Android app that counts how many Reels, Shorts and TikToks you scroll through each day, and blocks the short-video feed on Instagram, YouTube, TikTok, Facebook and Snapchat. It blocks only the addictive feed — DMs, stories, search and normal videos keep working." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does ShieldBrain block the whole app?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. ShieldBrain blocks only the short-video surface: the Reels feed on Instagram and Facebook, the Shorts feed on YouTube, the endless scroll on TikTok, and Spotlight on Snapchat. Everything else in each app — messages, stories, subscriptions, normal videos — works normally." }
-        },
-        {
-          "@type": "Question",
-          "name": "Which platforms does ShieldBrain support?",
-          "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain counts and blocks short-form video on five platforms: Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight. Each platform can be toggled on or off individually with one tap." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ShieldBrain private? Does it collect my data?",
-          "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain runs 100% on your device. It requires no account and no sign-up, and it does not collect, store, sell or transmit any personal data. The Android Accessibility Service is used strictly to detect short-form video feeds and count scrolls." }
-        },
-        {
-          "@type": "Question",
-          "name": "Why does ShieldBrain need the Accessibility Service?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Android's Accessibility Service is the only reliable way for an app to detect when a short-video feed like Reels or Shorts is on screen. ShieldBrain uses it solely to recognise those feeds, count your scrolls and show the block screen. No data leaves your phone." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ShieldBrain available on iPhone (iOS)?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. ShieldBrain is an Android-only app because it relies on Android's Accessibility Service to detect and block short-video feeds. There is currently no iOS version." }
-        },
-        {
-          "@type": "Question",
-          "name": "Where can I get ShieldBrain?",
-          "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is available for Android on Google Play." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much time can ShieldBrain save me?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most heavy short-video users spend one to three hours a day scrolling. As a reference point from the app itself, 38 reels equals roughly 49 minutes of watch time. Counting your scrolls first shows exactly how much time you stand to recover, then blocking the feeds returns that time to you." }
-        }
-      ]
-    }
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShieldBrain – Reels Blocker &amp; Video Counter for Android</title>
+  <meta name="description" content="Choose a daily video limit with ShieldBrain, a reels blocker for Android. Count Instagram Reels, YouTube Shorts and more, then pause for a reminder.">
+  <link rel="canonical" href="https://shieldbrain-app.lunarforge.dev/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#101211">
+  <link rel="icon" type="image/webp" href="images/home/mark.webp">
+  <link rel="apple-touch-icon" href="images/shieldbrain-app-icon.png">
+  <link rel="preload" href="fonts/sora_bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="images/home/today.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/landing.css">
+  <script src="js/home.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ShieldBrain">
+  <meta property="og:title" content="ShieldBrain – Reels Blocker &amp; Video Counter for Android">
+  <meta property="og:description" content="How many reels are enough? Choose a count before you scroll. ShieldBrain brings your goal back on screen when it’s time to pause.">
+  <meta property="og:url" content="https://shieldbrain-app.lunarforge.dev/">
+  <meta property="og:image" content="https://shieldbrain-app.lunarforge.dev/images/home/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="How many reels are enough? ShieldBrain’s Android dashboard showing an example of 38 videos.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ShieldBrain – Reels Blocker &amp; Video Counter for Android">
+  <meta name="twitter:description" content="Choose how many short videos you want to watch. See how a count-based reminder works on Android.">
+  <meta name="twitter:image" content="https://shieldbrain-app.lunarforge.dev/images/home/share.jpg">
+  <meta name="twitter:image:alt" content="ShieldBrain’s Android dashboard with Brainy and an example count of 38 videos.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shieldbrain-app.lunarforge.dev/#organization",
+        "name": "LunarForge Labs",
+        "email": "shieldbrain.app@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://shieldbrain-app.lunarforge.dev/#website",
+        "url": "https://shieldbrain-app.lunarforge.dev/",
+        "name": "ShieldBrain",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://shieldbrain-app.lunarforge.dev/#organization" },
+        "about": { "@id": "https://shieldbrain-app.lunarforge.dev/#app" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://shieldbrain-app.lunarforge.dev/#app",
+        "name": "ShieldBrain",
+        "url": "https://shieldbrain-app.lunarforge.dev/",
+        "operatingSystem": "Android",
+        "applicationCategory": "Productivity",
+        "description": "Count short videos across five supported feeds and choose a daily count for a reminder to stop scrolling.",
+        "image": "https://shieldbrain-app.lunarforge.dev/images/shieldbrain-app-icon.png",
+        "screenshot": "https://shieldbrain-app.lunarforge.dev/images/home/today.webp",
+        "author": { "@id": "https://shieldbrain-app.lunarforge.dev/#organization" },
+        "installUrl": "https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header w"><a class="logo" href="./index.html"><img src="images/shieldbrain-app-icon.png" alt="" width="32" height="32">ShieldBrain</a>
-<nav class="site-nav" aria-label="Main navigation"><a href="#block">What it blocks</a><a href="guides/index.html">Guides</a><a href="blog/index.html">Blog</a><a href="faq.html">FAQ</a></nav><a class="btn small" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain" rel="noopener">Get the app</a></header>
-<main id="main">
-<section class="hero w"><div class="hero-copy"><h1>How many reels did you watch today?</h1>
-<p>ShieldBrain counts every one. Then it blocks the short video feed, and the rest of the app keeps working.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain">Download for Android</a><p class="note">Free, with no account and no ads.</p></div>
-<img src="images/shieldbrain-reels-counter-dashboard.png" alt="ShieldBrain showing 38 reels scrolled today" width="941" height="1672" fetchpriority="high"></section>
-<section id="block" class="pink"><div class="w two"><div><h2>Block the feed. Keep your friends.</h2><p>ShieldBrain lets you choose which short-video feeds to block. These settings are managed in the Android app.</p></div><ul class="apps"><li><img src="images/instagram.png" alt="" width="36" height="36"><div><a href="guides/how-to-block-instagram-reels.html">Instagram</a><span>DMs, stories, posts</span></div><span class="platform-label">Reels</span></li><li><img src="images/youtube.png" alt="" width="36" height="36"><div><a href="guides/how-to-block-youtube-shorts.html">YouTube</a><span>Videos, subscriptions, search</span></div><span class="platform-label">Shorts</span></li><li><img src="images/tiktok.png" alt="" width="36" height="36"><div><a href="guides/how-to-block-tiktok-scrolling.html">TikTok</a><span>The app stays installed</span></div><span class="platform-label">For You</span></li><li><img src="images/facebook.png" alt="" width="36" height="36"><div><a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Facebook</a><span>Groups, marketplace, messages</span></div><span class="platform-label">Reels</span></li><li><img src="images/snapchat.png" alt="" width="36" height="36"><div><a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Snapchat</a><span>Chats with friends</span></div><span class="platform-label">Spotlight</span></li></ul></div></section>
-<section id="features" class="dark"><div class="w"><h2>See where your time goes</h2><p>Brainy, your in-app brain, reacts as you scroll.</p>
-<div class="shots" tabindex="0"><img src="images/shieldbrain-brainy-mascot-counter.png" alt="Brainy the mascot above the reel count" width="941" height="1672" loading="lazy"><img src="images/shieldbrain-per-app-breakdown.png" alt="Reels counted for each app" width="941" height="1672" loading="lazy"><img src="images/shieldbrain-weekly-trends-chart.png" alt="Weekly scrolling chart" width="941" height="1672" loading="lazy"><img src="images/shieldbrain-monthly-calendar-mood-diary.png" alt="Monthly calendar of scrolling" width="941" height="1672" loading="lazy"><img src="images/shieldbrain-brain-report-card.png" alt="Weekly Brain Report Card" width="941" height="1672" loading="lazy"><img src="images/shieldbrain-daily-reels-time-stats.png" alt="Daily reels and time stats" width="941" height="1672" loading="lazy"></div></div></section>
-<section id="how-it-works" class="w two"><h2>Set up in three steps</h2><ol class="steps">
-<li><h3>Install it</h3><p>Get ShieldBrain from Google Play. There is no sign-up.</p></li>
-<li><h3>Allow Accessibility access</h3><p>Android needs this so the app can spot a short video feed. It is used only to count and block. Your data stays on your phone.</p></li>
-<li><h3>Pick what to block</h3><p>Watch your daily number, then switch off the feeds that eat your time.</p></li></ol></section>
-<section id="faq" class="w two"><h2>Questions</h2><div class="faq-list"><details class="faq-item">
-        <summary>What is ShieldBrain?</summary>
-        <div class="answer"><p>ShieldBrain is a free Android app that counts how many Reels, Shorts and TikToks you scroll through each day, and blocks the short-video feed on Instagram, YouTube, TikTok, Facebook and Snapchat. It blocks only the addictive feed — DMs, stories, search and normal videos keep working.</p></div>
-      </details><details class="faq-item">
-        <summary>Does ShieldBrain block the whole app?</summary>
-        <div class="answer"><p>No. ShieldBrain blocks only the short-video surface: the Reels feed on Instagram and Facebook, the Shorts feed on YouTube, the endless scroll on TikTok, and Spotlight on Snapchat. Everything else works normally.</p><p><a href="guides/how-to-block-instagram-reels.html">Learn more: how feed-level blocking works →</a></p></div>
-      </details><details class="faq-item">
-        <summary>Which platforms does ShieldBrain support?</summary>
-        <div class="answer"><p>Five platforms: Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight. Each can be toggled on or off individually with one tap.</p></div>
-      </details><details class="faq-item">
-        <summary>Is ShieldBrain private? Does it collect my data?</summary>
-        <div class="answer"><p>ShieldBrain runs 100% on your device. No account, no sign-up, no cloud, no ads. It does not collect, store, sell or transmit any personal data.</p></div>
-      </details><details class="faq-item">
-        <summary>Why does ShieldBrain need the Accessibility Service?</summary>
-        <div class="answer"><p>Android's Accessibility Service is the only reliable way for an app to detect when a short-video feed is on screen. ShieldBrain uses it solely to recognise Reels/Shorts/TikTok feeds, count scrolls and show the block screen. Nothing leaves your phone.</p></div>
-      </details><details class="faq-item">
-        <summary>Is ShieldBrain available on iPhone (iOS)?</summary>
-        <div class="answer"><p>No — ShieldBrain is Android-only, because it relies on Android's Accessibility Service to detect and block short-video feeds.</p></div>
-      </details><details class="faq-item">
-        <summary>Where can I get ShieldBrain?</summary>
-        <div class="answer"><p>ShieldBrain is available for Android on Google Play.</p></div>
-      </details><details class="faq-item">
-        <summary>How much time can ShieldBrain save me?</summary>
-        <div class="answer"><p>Heavy short-video users typically spend 1–3 hours a day scrolling — in the app's own units, 38 reels ≈ 49 minutes. Counting shows the real number; blocking gives the time back.</p><p><a href="guides/reels-counter-how-many-reels-do-i-watch.html">Learn more: how many reels do you actually watch? →</a></p></div>
-      </details></div></section>
-<section class="end"><h2>Your next reel can wait.</h2><a class="btn" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain">Get ShieldBrain for Android</a></section>
-</main>
-<footer class="site-footer w"><ul><li><a href="guides/how-to-stop-doomscrolling.html">How to stop doomscrolling</a></li><li><a href="guides/how-to-block-youtube-shorts.html">Block YouTube Shorts</a></li><li><a href="guides/how-to-block-instagram-reels.html">Block Instagram Reels</a></li><li><a href="guides/how-to-block-tiktok-scrolling.html">Block TikTok scrolling</a></li><li><a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Block Facebook Reels and Spotlight</a></li><li><a href="guides/reels-counter-how-many-reels-do-i-watch.html">How many reels do you watch?</a></li><li><a href="guides/dopamine-detox-guide.html">Dopamine detox guide</a></li><li><a href="guides/reduce-screen-time-android.html">Reduce screen time on Android</a></li></ul><p><a href="privacy-policy.html">Privacy policy</a> <a href="mailto:shieldbrain.app@gmail.com">Contact</a> <span>LunarForge Labs</span></p></footer>
-</body></html>
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 26">
+      <path fill="currentColor" d="M2 1.3 14 13 2 24.7c-.5-.5-.7-1.1-.7-2V3.3c0-.9.2-1.5.7-2ZM3.5.6l13.4 7.6-2.1 3.5L3.5.6Zm14.6 8.3 4.3 2.5c1.3.7 1.3 2.5 0 3.2l-4.3 2.5-2.9-4.1 2.9-4.1Zm-1.2 8.9L3.5 25.4l11.3-11.1 2.1 3.5Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="five" viewBox="0 0 39 26">
+      <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.2" d="M9 3 6 23M17 2l-3 21M25 3l-3 21M33 2l-3 20M2 19 37 6"/>
+    </symbol>
+  </svg>
+
+  <header class="wrap masthead">
+    <a class="brand" href="./index.html"><img src="images/home/mark.webp" width="42" height="42" alt="">ShieldBrain</a>
+    <button class="menu" aria-expanded="false" aria-controls="navigation" hidden>Menu<span></span></button>
+    <nav id="navigation" aria-label="Main">
+      <a href="#how-it-works">How it works</a>
+      <a href="#block">Supported apps</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="download" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain">Get the app <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" id="what-is-shieldbrain">
+      <div class="intro">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#five"/></svg> Reels blocker for Android</p>
+        <h1>How many<br> reels are<br> <span>enough?<svg viewBox="0 0 414 32" aria-hidden="true">
+          <path d="M2 24C100 1 265 -5 408 15c6 1 6 5 0 5C297 10 142 10 6 30c-5 1-8-4-4-6Z"/>
+          <path d="M24 28C180 4 299 10 367 17Q227 10 24 28Z"/>
+        </svg></span></h1>
+        <p class="lead">Pick a number before you scroll. Say, 10 reels a day. ShieldBrain counts short videos as you watch and interrupts the feed with a reminder at your limit.</p>
+        <div class="actions">
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain"><svg aria-hidden="true"><use href="#play"/></svg>Get it on Google Play</a>
+          <a class="try" href="#demo"><span aria-hidden="true"></span>Try the demo</a>
+        </div>
+      </div>
+      <figure class="art">
+        <div class="disc"></div>
+        <svg viewBox="0 0 620 640" class="orbit" aria-hidden="true" fill="none">
+          <g transform="rotate(-27 310 320)" stroke-width="1.6">
+            <ellipse cx="310" cy="320" rx="337" ry="116" stroke="#d1ffe6"/>
+            <ellipse cx="310" cy="320" rx="337" ry="116" stroke="#12392e" clip-path="url(#inside)"/>
+            <defs><clipPath id="inside"><circle cx="310" cy="320" r="242"/></clipPath></defs>
+          </g>
+          <path fill="#ffabc1" d="M88 107q4 31 30 34-26 4-30 34-4-30-30-34 26-3 30-34Z"/>
+          <path fill="#f7f8ed" d="M124 93q1 15 13 17-12 2-13 17-2-15-14-17 12-2 14-17Zm398 383q4 35 32 38-28 4-32 38-4-34-32-38 28-3 32-38Z"/>
+          <path fill="#95efc8" d="M563 459q2 17 16 19-14 1-16 19-3-18-17-19 14-2 17-19Z"/>
+          <circle cx="36" cy="413" r="8" fill="#f6f7ea"/>
+          <circle cx="556" cy="104" r="6" fill="#96edc8"/>
+          <path d="M481 113q19-20 35-27m-24 45 35-10m-63-22 17-35" stroke="#faf9ee" stroke-linecap="round" stroke-width="5"/>
+        </svg>
+        <img class="phone" src="images/home/today.webp" width="604" height="1267" fetchpriority="high" alt="ShieldBrain’s Today screen. Brainy sits above an example total of 38 videos, 22 from Instagram and 16 from YouTube Shorts.">
+        <figcaption class="sr">Today combines your counts across feeds so you can see where the videos came from.</figcaption>
+      </figure>
+    </section>
+    <div class="wrap platforms">
+      <span class="eyebrow">Works with</span>
+      <ul>
+        <li><img src="images/instagram.png" width="27" height="27" alt="">Instagram</li>
+        <li><img src="images/youtube.png" width="27" height="27" alt="">YouTube Shorts</li>
+        <li><img src="images/tiktok.png" width="27" height="27" alt="">TikTok</li>
+        <li><img src="images/facebook.png" width="27" height="27" alt="">Facebook</li>
+        <li><img src="images/snapchat.png" width="27" height="27" alt="">Snapchat</li>
+      </ul>
+    </div>
+    <div class="paper">
+      <section class="wrap split chapter" id="how-it-works">
+        <div class="story">
+          <p class="eyebrow">How it works</p>
+          <h2>You opened Instagram to reply to a friend.</h2>
+          <p>You sent “See you at six.” Then you watched the reel they’d sent. That explains the first one. How did you get to number 23?</p>
+          <p>In ShieldBrain’s <strong>Dream</strong> tab, write down something you’d like to do instead. Turn on <strong>Interrupt me</strong> and choose a count under <strong>Interruption timing</strong>.</p>
+          <p>Once you reach that daily count during a run of videos, your own words come back on screen. You can leave the feed right there.</p>
+        </div>
+        <div id="demo" class="demo" aria-labelledby="demo-title" role="group" tabindex="-1">
+          <div class="demo-top"><h3 id="demo-title">Try a video limit</h3><span class="eyebrow">Demo</span></div>
+          <p>Simulate one continuous scroll. This demo can’t see your phone or your feeds.</p>
+          <div id="controls" hidden>
+            <fieldset>
+              <legend>Pick a limit</legend>
+              <label><input type="radio" name="limit" value="10" checked><span>10</span></label>
+              <label><input type="radio" name="limit" value="15"><span>15</span></label>
+              <label><input type="radio" name="limit" value="20"><span>20</span></label>
+            </fieldset>
+            <div class="viewer" aria-hidden="true">
+              <div id="feed">
+                <svg viewBox="0 0 420 200" preserveAspectRatio="xMidYMid slice" class="land" fill="currentColor">
+                  <circle cx="310" cy="85" r="39" fill="var(--sun)"/>
+                  <path d="M0 132 104 73l25 17 55-27 76 69 124-65 36 26v107H0Z" fill="var(--hill)"/>
+                  <path d="M0 102q42-32 114 4t185 12q59-24 121-21v103H0Z" fill="var(--ridge)"/>
+                  <path d="M0 130h420v70H0Z" fill="var(--sea)"/>
+                  <path d="M252 134h94l-63 6 40 2-57 4 43 1-34 6 65 3-102 5 41-6-40-4 39-7-29-2 35-5Z" fill="var(--sun)"/>
+                  <path d="M0 141q45 0 131 29t178 30H0Zm420 11-118 28 63-2-75 22h130Z"/>
+                  <path d="M166 38q11-3 17 6 6-9 16-8m4 20q8-2 11 4 3-8 13-6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="counter"><b id="count">0</b> / <span id="limit">10</span><small>videos counted</small></div>
+              </div>
+              <div id="pause" hidden>
+                <img src="images/home/brainy.webp" width="78" height="55" loading="lazy" alt="">
+                <span class="eyebrow" id="pause-count"></span>
+                <span>You said you wanted</span>
+                <strong>“To finish my sketchbook.”</strong>
+              </div>
+              <p id="closed" hidden>Feed closed.<br>Back to the sketchbook.</p>
+            </div>
+            <p role="status" class="sr" id="status" aria-atomic="true"></p>
+            <button class="button" id="advance">Next reel</button>
+            <div class="tools">
+              <button id="jump">Skip to the last reel</button>
+              <button id="reset">Reset demo</button>
+            </div>
+          </div>
+          <noscript><p>Imagine you pick 10 and scroll through 10 reels in a row. ShieldBrain can show your goal, like “To finish my sketchbook.” Choose “OK, I’ll close this” to return to your Android home screen.</p></noscript>
+        </div>
+      </section>
+
+      <section id="block" class="chapter wrap split">
+        <div>
+          <p class="eyebrow">Supported apps</p>
+          <h2>Keep the inbox.<br>Pause the reels.</h2>
+          <p>Your reply doesn’t count as a reel. But if a friend sends you one and you open it in the Reels viewer, that video can count.</p>
+          <p>The five feeds share one daily total. Six Reels on Instagram and four Shorts on YouTube can take you to ten.</p>
+        </div>
+        <table class="feeds">
+          <caption class="sr">Short-video feeds ShieldBrain can interrupt and examples of screens it leaves alone</caption>
+          <thead><tr><th scope="col">Counted feed</th><th scope="col">Still available</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="guides/how-to-block-instagram-reels.html">Instagram Reels</a></th><td>Direct messages</td></tr>
+            <tr><th scope="row"><a href="guides/how-to-block-youtube-shorts.html">YouTube Shorts</a></th><td>Regular videos</td></tr>
+            <tr><th scope="row"><a href="guides/how-to-block-tiktok-scrolling.html">TikTok videos</a></th><td>Inbox and profile</td></tr>
+            <tr><th scope="row"><a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Facebook Reels</a></th><td>Groups and posts</td></tr>
+            <tr><th scope="row"><a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Snapchat Spotlight</a></th><td>Chat</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="wrap chapter" id="features">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Inside ShieldBrain</p>
+          <h2>What made up<br>those 38 videos?</h2>
+        </div>
+        <div>
+          <p>Start with a day of counting. Check which app contributed the most, then look back over the week. Was that a typical Friday?</p>
+          <p>Brainy, the little pink brain, changes expression as the count grows. These screens show an example day.</p>
+        </div>
+      </div>
+      <div id="screenshots" class="shots">
+        <figure>
+          <div><img src="images/home/by-app.webp" alt="Where they went shows 22 Instagram Reels, 16 YouTube Shorts and zero videos in the other three feeds." width="660" height="686" loading="lazy"></div>
+          <figcaption><strong>By app</strong>Most of Friday’s videos came from Instagram. That’s a good place to start looking.</figcaption>
+        </figure>
+        <figure>
+          <div><img src="images/home/week.webp" alt="Weekly Trends chart for July 6 to 12 with a bar for 38 videos on Friday." width="580" height="680" loading="lazy"></div>
+          <figcaption><strong>By day</strong>One bar is a starting point. A full week makes it easier to spot a pattern.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="compare">
+      <div class="wrap chapter">
+        <p class="eyebrow">Choosing a limit</p>
+        <h2>Ten minutes or ten reels?</h2>
+        <div class="choices">
+          <article>
+            <h3>“I’ve got ten minutes.”</h3>
+            <p>Use an app timer in Android’s Digital Wellbeing if you need to leave soon. Messages, posts and reels all use up the time. When it runs out, Android closes the app.</p>
+            <a href="guides/reduce-screen-time-android.html">Compare Android screen time controls</a>
+          </article>
+          <article>
+            <h3>“I’ll watch ten reels.”</h3>
+            <p>Choose a video count if it’s the swiping you want to interrupt. You can take your time writing a reply. Just remember that ten videos can be very different lengths.</p>
+            <a href="guides/reels-counter-how-many-reels-do-i-watch.html">How a reels counter works</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap chapter split" id="privacy">
+      <div>
+        <p class="eyebrow">Privacy &amp; permissions</p>
+        <h2>What does ShieldBrain see?</h2>
+      </div>
+      <div>
+        <p>Android’s Accessibility Service lets ShieldBrain check screen labels, layout and scroll events to recognise a short-video feed. It uses those signals on your phone to count videos and show reminders. “Display over other apps” allows the floating counter.</p>
+        <p>Screen content and reel history aren’t sent to analytics. Your counts and Dream are stored locally and may be included in Android backups.</p>
+        <p>Separate usage events go to PostHog by default, including setup steps, permission status and purchase outcomes, with an installation ID and device details. Google Play and RevenueCat handle subscriptions.</p>
+        <p>To stop detection, go to <strong>Android Settings → Accessibility → ShieldBrain</strong> and turn the service off. Some phones group it under Installed apps.</p>
+        <a class="text-link" href="privacy-policy.html">Read the privacy policy</a>
+      </div>
+    </section>
+    <section class="wrap chapter split" id="faq">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2>Before you<br>start counting.</h2>
+      </div>
+      <div class="questions">
+        <details>
+          <summary>Can I set a different limit for each app?</summary>
+          <p>There’s one limit across supported feeds. Choose a number from 10 to 500 in Dream. You can still see the count for each app separately on Today.</p>
+        </details>
+        <details>
+          <summary>Will it stop me on exactly the tenth video?</summary>
+          <p>It can, if you’re scrolling continuously. The first reminder needs a saved Dream, interruptions switched on and at least three videos in a row. If the tenth is a single reel you opened in a chat, the reminder can come later.</p>
+        </details>
+        <details>
+          <summary>What if I want to keep watching?</summary>
+          <p>“OK, I’ll close this” takes you to the Android home screen. To continue straight away, the app asks you to type a phrase three times. The reminder also times out. You can turn off “Interrupt me” and keep counting.</p>
+        </details>
+        <details>
+          <summary>Why did the counter miss a reel?</summary>
+          <p>A quick swipe can pass before a video registers. Changes to the feed layout can also affect detection. If the count stays still, check that tracking and Accessibility are on and your plan is active.</p>
+        </details>
+        <details>
+          <summary>Is ShieldBrain free?</summary>
+          <p>It’s free to install with in-app purchases. Counting and interruptions require an active trial or subscription. Check the offer in the app for current trial terms and local pricing.</p>
+        </details>
+        <details>
+          <summary>Can I use ShieldBrain on an iPhone?</summary>
+          <p>ShieldBrain is available for Android only. It uses Android’s Accessibility Service to recognise the feed you’re watching.</p>
+        </details>
+      </div>
+    </section>
+    <aside class="wrap contact">
+      <img src="images/home/brainy.webp" alt="" width="100" height="71" loading="lazy">
+      <div>
+        <h2>Made by LunarForge Labs</h2>
+        <p>Spotted a missed count? Email us the app name, your phone model and Android version so we can try to reproduce it. You can leave out your messages and screenshots.</p>
+      </div>
+      <a class="text-link" href="mailto:shieldbrain.app@gmail.com">shieldbrain.app@gmail.com</a>
+    </aside>
+    <section class="closing">
+      <div class="wrap">
+        <h2>How many will<br>you watch today?</h2>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain"><svg aria-hidden="true"><use href="#play"/></svg>Get it on Google Play</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./index.html"><img src="images/home/mark.webp" width="36" height="36" alt="" loading="lazy">ShieldBrain</a>
+    <nav aria-label="Further reading">
+      <a href="guides/index.html">Guides</a>
+      <a href="guides/how-to-stop-doomscrolling.html">How to stop doomscrolling</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="faq.html">Full FAQ</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+    </nav>
+    <small>© 2026 LunarForge Labs</small>
+  </footer>
+</body>
+</html>

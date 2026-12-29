@@ -32,20 +32,22 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What is ShieldBrain?", "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is a free Android app by LunarForge Labs that counts every Reel, Short and TikTok you scroll through, and blocks the short-video feed on Instagram, YouTube, TikTok, Facebook and Snapchat without blocking the whole app." } },
-        { "@type": "Question", "name": "How does the reels counter work?", "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain uses Android's Accessibility Service to detect when a short-video feed is on screen and counts each video you swipe to. It shows a live daily count, estimated minutes spent, per-app breakdown, weekly and monthly trends, and lifetime totals — all computed on your device." } },
-        { "@type": "Question", "name": "How does the shorts blocker work?", "acceptedAnswer": { "@type": "Answer", "text": "When blocking is enabled for a platform, ShieldBrain detects the moment its short-video feed opens and immediately shows a block screen instead. Only the feed is blocked: DMs, chats, stories, search, subscriptions and normal videos keep working. Each platform has its own on/off toggle." } },
-        { "@type": "Question", "name": "Which platforms does ShieldBrain support?", "acceptedAnswer": { "@type": "Answer", "text": "Five: Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight — for both counting and blocking." } },
-        { "@type": "Question", "name": "Does ShieldBrain block the whole app?", "acceptedAnswer": { "@type": "Answer", "text": "No. ShieldBrain blocks only the short-video feed surface. Everything else in each app keeps working normally, which is why the block is sustainable where whole-app blockers fail." } },
-        { "@type": "Question", "name": "Is ShieldBrain free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, ShieldBrain is free to download on Google Play." } },
-        { "@type": "Question", "name": "Is ShieldBrain available for iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "No. ShieldBrain is Android-only because it relies on Android's Accessibility Service, which has no iOS equivalent." } },
-        { "@type": "Question", "name": "Why does ShieldBrain need the Accessibility Service permission?", "acceptedAnswer": { "@type": "Answer", "text": "The Accessibility Service is the only reliable Android mechanism for detecting which screen is currently visible inside another app. ShieldBrain uses it strictly to recognise short-video feeds, count scrolls and display the block screen. It is not used to read messages, passwords or any other content." } },
-        { "@type": "Question", "name": "Does ShieldBrain collect or share my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. ShieldBrain requires no account, uses no cloud, shows no tracking ads, and does not collect, store, sell or transmit any personal data. All counting and blocking runs 100% on your device." } },
-        { "@type": "Question", "name": "Will ShieldBrain drain my battery?", "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is designed to be lightweight: it only reacts to screen changes in the five supported apps and does no background networking. Typical battery impact is minimal." } },
-        { "@type": "Question", "name": "Can I pause counting or unblock a platform?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each platform's block is an individual toggle you can switch off at any time, and a Pause Counting option lets you take a break for a duration you choose. ShieldBrain gives you control rather than locking you out." } },
-        { "@type": "Question", "name": "What is the Brain Report Card?", "acceptedAnswer": { "@type": "Answer", "text": "The Brain Report Card is ShieldBrain's weekly summary: a letter grade for your scrolling, total reels scrolled, estimated time spent, and your cleanest and heaviest days. You can share it as an image with friends for accountability." } },
-        { "@type": "Question", "name": "Where can I get ShieldBrain?", "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is available for Android on Google Play." } },
-        { "@type": "Question", "name": "Who makes ShieldBrain?", "acceptedAnswer": { "@type": "Answer", "text": "ShieldBrain is developed by LunarForge Labs, an independent Android developer. The app's mascot is Brainy, a pink cartoon brain whose mood reflects how much you scrolled." } }
+        {"@type": "Question", "name": "What is ShieldBrain?", "acceptedAnswer": {"@type": "Answer", "text": "ShieldBrain is an Android short-video counter and reels blocker from LunarForge Labs. Set a daily count for the first reminder. You can leave the feed when you see your saved goal. Learn more about ShieldBrain →"}},
+        {"@type": "Question", "name": "How does the reels counter work?", "acceptedAnswer": {"@type": "Answer", "text": "Android’s Accessibility Service helps recognise a supported feed and detect when a new video stays on screen. The count is an estimate. Quick swipes, ads and changes in app layouts can affect detection. Check Today for counts by app and Trends for weekly and monthly views. Learn more: How many reels do you watch a day? →"}},
+        {"@type": "Question", "name": "How does the shorts blocker work?", "acceptedAnswer": {"@type": "Answer", "text": "Save a goal under Dream and enable Interrupt me. Choose a daily count from 10 to 500 under Interruption timing. Once you reach the count during a continuous scroll, your goal appears. The first reminder needs at least three videos in a row. You can leave the feed or continue. Learn more: Block Instagram Reels without deleting Instagram →"}},
+        {"@type": "Question", "name": "Which platforms does ShieldBrain support?", "acceptedAnswer": {"@type": "Answer", "text": "Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight share one daily total. Guides: YouTube Shorts · Instagram Reels · TikTok · Facebook Reels & Snapchat Spotlight"}},
+        {"@type": "Question", "name": "Does ShieldBrain block the whole app?", "acceptedAnswer": {"@type": "Answer", "text": "No. The interruption targets supported video viewers. You can still use other screens such as your inbox or normal YouTube videos."}},
+        {"@type": "Question", "name": "What is the Brain Report Card?", "acceptedAnswer": {"@type": "Answer", "text": "Your weekly scrolling grade, shareable as an image. The report shows total reels, estimated time and your lightest and heaviest days. You can share it if you choose."}},
+        {"@type": "Question", "name": "Why does ShieldBrain need the Accessibility Service permission?", "acceptedAnswer": {"@type": "Answer", "text": "The service checks screen labels, layout and scroll events to recognise a supported feed, count videos and display a reminder. These signals are processed locally. Turn off ShieldBrain in Android’s Accessibility settings to stop detection."}},
+        {"@type": "Question", "name": "Does ShieldBrain collect, store or sell my data?", "acceptedAnswer": {"@type": "Answer", "text": "Your counts and saved Dream are stored locally. Android backups can include app data. Screen contents and reel history are excluded from analytics. The app sends usage events by default, including setup and permission status. Google Play and RevenueCat handle subscriptions. Read the privacy policy for details."}},
+        {"@type": "Question", "name": "Will ShieldBrain drain my battery?", "acceptedAnswer": {"@type": "Answer", "text": "Battery use varies by phone and usage. Check Android’s battery usage screen for ShieldBrain after a normal day."}},
+        {"@type": "Question", "name": "Is ShieldBrain free?", "acceptedAnswer": {"@type": "Answer", "text": "It’s free to install. Counting and interruptions require an active trial or subscription. See the in-app offer for current terms."}},
+        {"@type": "Question", "name": "Is ShieldBrain available for iPhone (iOS)?", "acceptedAnswer": {"@type": "Answer", "text": "ShieldBrain is currently available only for Android."}},
+        {"@type": "Question", "name": "Where can I get ShieldBrain?", "acceptedAnswer": {"@type": "Answer", "text": "ShieldBrain is available for Android on Google Play."}},
+        {"@type": "Question", "name": "Who makes ShieldBrain?", "acceptedAnswer": {"@type": "Answer", "text": "ShieldBrain is developed by LunarForge Labs, an independent Android developer. Contact: shieldbrain.app@gmail.com."}},
+        {"@type": "Question", "name": "Can I pause counting or turn off interruptions?", "acceptedAnswer": {"@type": "Answer", "text": "Use the tracking switch in Settings to stop counting. Turn off Interrupt me in Dream to keep counting without the reminders."}},
+        {"@type": "Question", "name": "Should I count first or block immediately?", "acceptedAnswer": {"@type": "Answer", "text": "Try counting for a typical day. Check the per-app breakdown, then decide when a reminder would be useful. Learn more: How to stop doomscrolling →"}},
+        {"@type": "Question", "name": "Does ShieldBrain work for kids' phones / parental use?", "acceptedAnswer": {"@type": "Answer", "text": "The reminders can be dismissed and tracking can be turned off. ShieldBrain is intended for people managing their own scrolling. Use dedicated parental controls if you need an enforced limit. Learn more: Reduce screen time on Android →"}}
       ]
     }
   ]
@@ -88,8 +90,8 @@
     <details class="faq-item" open>
       <summary>What is ShieldBrain?</summary>
       <div class="answer">
-        <p><strong>ShieldBrain is a free Android app that counts and blocks short-form video.</strong></p>
-        <p>It tracks every Instagram Reel, YouTube Short, TikTok, Facebook Reel and Snapchat Spotlight video you scroll through, and — when you're ready — blocks those feeds without blocking the apps themselves. It's built for anyone trying to quit doomscrolling: students, professionals, parents and dopamine-detoxers.</p>
+        <p>ShieldBrain is an Android short-video counter and reels blocker from LunarForge Labs.</p>
+        <p>Set a daily count for the first reminder. You can leave the feed when you see your saved goal.</p>
         <p><a href="./index.html#what-is-shieldbrain">Learn more about ShieldBrain →</a></p>
       </div>
     </details>
@@ -97,8 +99,8 @@
     <details class="faq-item">
       <summary>How does the reels counter work?</summary>
       <div class="answer">
-        <p><strong>It counts automatically, on-device, with no setup beyond one permission.</strong></p>
-        <p>Using Android's Accessibility Service, ShieldBrain recognises when a short-video feed is on screen and counts each video you swipe to. You get a live daily count with estimated minutes ("38 reels ≈ 49 minutes"), a per-app breakdown, weekly and monthly trends, and lifetime totals.</p>
+        <p>Android’s Accessibility Service helps recognise a supported feed and detect when a new video stays on screen.</p>
+        <p>The count is an estimate. Quick swipes, ads and changes in app layouts can affect detection. Check Today for counts by app and Trends for weekly and monthly views.</p>
         <p><a href="guides/reels-counter-how-many-reels-do-i-watch.html">Learn more: How many reels do you watch a day? →</a></p>
       </div>
     </details>
@@ -106,8 +108,8 @@
     <details class="faq-item">
       <summary>How does the shorts blocker work?</summary>
       <div class="answer">
-        <p><strong>It blocks the feed the instant it opens — and only the feed.</strong></p>
-        <p>With blocking enabled for a platform, opening its Reels/Shorts/Spotlight surface shows a block screen instead of the videos. DMs, chats, stories, search, subscriptions and normal videos keep working. Each platform is an individual toggle, so your rules stay yours.</p>
+        <p>Save a goal under Dream and enable Interrupt me. Choose a daily count from 10 to 500 under Interruption timing.</p>
+        <p>Once you reach the count during a continuous scroll, your goal appears. The first reminder needs at least three videos in a row. You can leave the feed or continue.</p>
         <p><a href="guides/how-to-block-instagram-reels.html">Learn more: Block Instagram Reels without deleting Instagram →</a></p>
       </div>
     </details>
@@ -115,7 +117,7 @@
     <details class="faq-item">
       <summary>Which platforms does ShieldBrain support?</summary>
       <div class="answer">
-        <p><strong>Five platforms, for both counting and blocking:</strong> Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight.</p>
+        <p>Instagram Reels, YouTube Shorts, TikTok, Facebook Reels and Snapchat Spotlight share one daily total.</p>
         <p>Guides: <a href="guides/how-to-block-youtube-shorts.html">YouTube Shorts</a> · <a href="guides/how-to-block-instagram-reels.html">Instagram Reels</a> · <a href="guides/how-to-block-tiktok-scrolling.html">TikTok</a> · <a href="guides/how-to-block-facebook-reels-snapchat-spotlight.html">Facebook Reels &amp; Snapchat Spotlight</a></p>
       </div>
     </details>
@@ -123,7 +125,7 @@
     <details class="faq-item">
       <summary>Does ShieldBrain block the whole app?</summary>
       <div class="answer">
-        <p><strong>No — that's the point.</strong> Whole-app blockers fail because you need the apps for messages and search, so you disable them. ShieldBrain removes only the infinite-scroll trap and leaves everything useful intact, which makes the block sustainable.</p>
+        <p>No. The interruption targets supported video viewers. You can still use other screens such as your inbox or normal YouTube videos.</p>
       </div>
     </details>
 
@@ -131,7 +133,7 @@
       <summary>What is the Brain Report Card?</summary>
       <div class="answer">
         <p><strong>Your weekly scrolling grade, shareable as an image.</strong></p>
-        <p>Every week Brainy grades you (A+ down), with total reels scrolled, estimated life spent, and your cleanest and heaviest days. Sharing it with a friend adds the accountability that habit research says roughly doubles success rates.</p>
+        <p>The report shows total reels, estimated time and your lightest and heaviest days. You can share it if you choose.</p>
       </div>
     </details>
 
@@ -140,23 +142,23 @@
     <details class="faq-item">
       <summary>Why does ShieldBrain need the Accessibility Service permission?</summary>
       <div class="answer">
-        <p><strong>It's the only reliable way on Android to know a short-video feed is on screen.</strong></p>
-        <p>ShieldBrain uses the Accessibility Service strictly to recognise Reels/Shorts/TikTok/Spotlight surfaces, count your swipes and show the block screen. It is not used to read messages, passwords or any other content, and nothing it sees ever leaves your phone.</p>
+        <p>The service checks screen labels, layout and scroll events to recognise a supported feed, count videos and display a reminder.</p>
+        <p>These signals are processed locally. Turn off ShieldBrain in Android’s Accessibility settings to stop detection.</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>Does ShieldBrain collect, store or sell my data?</summary>
       <div class="answer">
-        <p><strong>No. Nothing leaves your phone. Ever.</strong></p>
-        <p>No account, no sign-up, no cloud sync, no tracking ads. All counting and blocking runs 100% on-device. Uninstalling the app removes everything.</p>
+        <p>Your counts and saved Dream are stored locally. Android backups can include app data. Screen contents and reel history are excluded from analytics.</p>
+        <p>The app sends usage events by default, including setup and permission status. Google Play and RevenueCat handle subscriptions. Read the <a href="privacy-policy.html">privacy policy</a> for details.</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>Will ShieldBrain drain my battery?</summary>
       <div class="answer">
-        <p><strong>Battery impact is minimal.</strong> ShieldBrain reacts only to screen changes in the five supported apps and performs no background networking — there is no server to talk to.</p>
+        <p>Battery use varies by phone and usage. Check Android’s battery usage screen for ShieldBrain after a normal day.</p>
       </div>
     </details>
 
@@ -164,13 +166,13 @@
 
     <details class="faq-item">
       <summary>Is ShieldBrain free?</summary>
-      <div class="answer"><p><strong>Yes</strong> — free to download on Google Play.</p></div>
+      <div class="answer"><p>It’s free to install. Counting and interruptions require an active trial or subscription. See the in-app offer for current terms.</p></div>
     </details>
 
     <details class="faq-item">
       <summary>Is ShieldBrain available for iPhone (iOS)?</summary>
       <div class="answer">
-        <p><strong>No, Android only.</strong> ShieldBrain depends on Android's Accessibility Service to detect and block feeds; iOS has no equivalent mechanism for third-party apps.</p>
+        <p>ShieldBrain is currently available only for Android.</p>
       </div>
     </details>
 
@@ -187,16 +189,16 @@
     <h2>Using ShieldBrain</h2>
 
     <details class="faq-item">
-      <summary>Can I pause counting or unblock a platform?</summary>
+      <summary>Can I pause counting or turn off interruptions?</summary>
       <div class="answer">
-        <p><strong>Yes, any time.</strong> Every platform's block is an individual toggle, and "Pause counting" lets you take a break for a duration you choose. ShieldBrain is a tool you control — not a warden.</p>
+        <p>Use the tracking switch in Settings to stop counting. Turn off Interrupt me in Dream to keep counting without the reminders.</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>Should I count first or block immediately?</summary>
       <div class="answer">
-        <p><strong>Count for 3–7 days first if you can.</strong> A concrete baseline ("482 reels today") turns the block from a restriction into a relief, and gives your Trends chart a dramatic before/after. If you're already sure, block on day one.</p>
+        <p>Try counting for a typical day. Check the per-app breakdown, then decide when a reminder would be useful.</p>
         <p><a href="guides/how-to-stop-doomscrolling.html">Learn more: How to stop doomscrolling →</a></p>
       </div>
     </details>
@@ -204,14 +206,14 @@
     <details class="faq-item">
       <summary>Does ShieldBrain work for kids' phones / parental use?</summary>
       <div class="answer">
-        <p><strong>Yes, practically.</strong> Parents use ShieldBrain to switch off short-video feeds on a child's Android phone while keeping chat and school apps working. Because only the feed disappears, it causes far less conflict than removing apps entirely.</p>
+        <p>The reminders can be dismissed and tracking can be turned off. ShieldBrain is intended for people managing their own scrolling. Use dedicated parental controls if you need an enforced limit.</p>
         <p><a href="guides/reduce-screen-time-android.html">Learn more: Reduce screen time on Android →</a></p>
       </div>
     </details>
 
     <div class="guide-cta">
       <h2>Still curious? Try it yourself.</h2>
-      <p>The counter answers the biggest question of all: how much are the feeds really costing you?</p>
+      <p>ShieldBrain can interrupt scrolling at a daily video count you choose. Counting and reminders require a trial or subscription.</p>
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.LunarForgeLabs.ShieldBrain" rel="noopener">Get ShieldBrain on Google Play</a>
     </div>
   </article>
@@ -222,7 +224,7 @@
   <div class="container footer-grid">
     <div class="footer-about">
       <a class="brand" href="./index.html"><img src="images/shieldbrain-app-icon.png" alt="" width="36" height="36" loading="lazy"> ShieldBrain</a>
-      <p>ShieldBrain – Reels Counter &amp; Shorts Blocker is a free Android app that counts your short-video scrolling and blocks the Reels, Shorts, TikTok, Facebook Reels and Snapchat Spotlight feeds — without blocking the apps themselves.</p>
+      <p>ShieldBrain counts short videos on Android and can interrupt scrolling at a daily count you choose. In-app purchases are available.</p>
     </div>
     <div>
       <h4>Guides</h4>

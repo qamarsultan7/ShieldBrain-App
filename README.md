@@ -2,6 +2,12 @@
 
 Static marketing site for ShieldBrain, published from the `website/` directory.
 
+Open `website/index.html` directly to preview the site. Relative links include
+`index.html` so they also work from disk without JavaScript. Run
+`python scripts/check-indexability.py` to validate the site. The Pages workflow
+uses `--pages-dir pages-output` to create a separate copy with directory URLs
+matching the sitemap. The output directory must be new and outside `website/`.
+
 ## GitHub Pages deployment
 
 The workflow in `.github/workflows/deploy-pages.yml` deploys every push to `main`.
