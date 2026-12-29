@@ -23,6 +23,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Check links and prepare site
         run: python3 scripts/check-indexability.py --pages-dir pages-output
@@ -38,3 +41,10 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow after deployment
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python3 scripts/indexnow.py --site pages-output --before "$BEFORE" --send

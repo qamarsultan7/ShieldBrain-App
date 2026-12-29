@@ -19,6 +19,8 @@ urls = [node.text for node in ET.parse(ROOT / 'sitemap.xml').iter('{http://www.s
 errors = []
 if len(set(urls)) != len(urls):
     errors.append('Duplicate sitemap URLs')
+if BASE not in urls:
+    errors.append('The homepage is missing from the sitemap')
 if (ROOT / 'CNAME').read_text().strip() != urlsplit(BASE).hostname:
     errors.append('CNAME does not match the production domain')
 robots = RobotFileParser()
@@ -28,8 +30,11 @@ if BASE + 'sitemap.xml' not in (robots.site_maps() or []):
 links = {url: set() for url in urls}
 pages = {}
 for url in urls:
-    if not url.startswith(BASE) or not robots.can_fetch('Googlebot', url):
-        errors.append(f'{url}: wrong domain or blocked by robots.txt')
+    if not url.startswith(BASE):
+        errors.append(f'{url}: wrong domain')
+    for bot in ('Googlebot', 'Bingbot'):
+        if not robots.can_fetch(bot, url):
+            errors.append(f'{url}: robots.txt blocks {bot}')
     relative = unquote(urlsplit(url).path).lstrip('/')
     path = ROOT / (relative + 'index.html' if not relative or relative.endswith('/') else relative)
     if not path.is_file():
