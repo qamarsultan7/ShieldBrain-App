@@ -48,3 +48,16 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: python3 scripts/indexnow.py --site pages-output --before "$BEFORE" --send
+
+      - name: Check public sitemap, robots and pages
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          if ! python3 scripts/check-indexability.py --live; then
+            echo "Retrying after GitHub Pages caches refresh"
+            sleep 30
+            python3 scripts/check-indexability.py --live || {
+              echo "::warning::Public site checks failed. Review the URL details above."
+              exit 1
+            }
+          fi

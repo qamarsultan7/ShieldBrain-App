@@ -27,6 +27,39 @@ robots = RobotFileParser()
 robots.parse((ROOT / 'robots.txt').read_text(encoding='utf-8').splitlines())
 if BASE + 'sitemap.xml' not in (robots.site_maps() or []):
     errors.append('robots.txt is missing the production sitemap')
+
+
+def fetch_public(url):
+    request = Request(url, headers={'User-Agent': 'ShieldBrain-Indexability-Check/1.0'})
+    with urlopen(request, timeout=15) as response:
+        if response.status != 200 or response.url != url:
+            raise ValueError(f'status {response.status}, final URL {response.url}')
+        for directive in response.headers.get_all('X-Robots-Tag', []):
+            if re.search(r'\b(noindex|none)\b', directive, re.I):
+                errors.append(f'{url}: X-Robots-Tag {directive}')
+        print(f'{response.status} {url}')
+        return response.read().decode('utf-8-sig').replace('\r\n', '\n')
+
+
+if args.live:
+    try:
+        live_robots = RobotFileParser()
+        live_robots.parse(fetch_public(BASE + 'robots.txt').splitlines())
+        if BASE + 'sitemap.xml' not in (live_robots.site_maps() or []):
+            errors.append('Public robots.txt is missing the sitemap')
+        for url in urls:
+            if not live_robots.can_fetch('Bingbot', url):
+                errors.append(f'{url}: public robots.txt blocks Bingbot')
+    except Exception as exc:
+        errors.append(f'Public robots.txt: {exc}')
+    try:
+        live_map = ET.fromstring(fetch_public(BASE + 'sitemap.xml'))
+        live_urls = [node.text for node in live_map.findall('.//{*}loc')]
+        if sorted(live_urls) != sorted(urls):
+            errors.append('Public sitemap URLs differ from this deployment')
+    except Exception as exc:
+        errors.append(f'Public sitemap.xml: {exc}')
+
 links = {url: set() for url in urls}
 pages = {}
 for url in urls:
@@ -94,15 +127,13 @@ for url in urls:
             errors.append(f'{url}: missing resource {src}')
     if args.live:
         try:
-            with urlopen(Request(url, headers={'User-Agent': 'ShieldBrain-Indexability-Check/1.0'}), timeout=25) as response:
-                live = response.read().decode('utf-8')
-                if response.status != 200 or response.url != url:
-                    errors.append(f'{url}: status {response.status}, final URL {response.url}')
-                if 'noindex' in response.headers.get('X-Robots-Tag', '').lower():
-                    errors.append(f'{url}: HTTP noindex')
-                if not re.search(r'<link\s+rel="canonical"\s+href="' + re.escape(url) + '"', live):
-                    errors.append(f'{url}: live canonical mismatch')
-                print(f'{response.status} {url}')
+            live = fetch_public(url)
+            if re.search(r'<meta\b[^>]*(?:noindex|nofollow)', live, re.I):
+                errors.append(f'{url}: restrictive live meta directive')
+            if re.findall(r'<link\s+rel="canonical"\s+href="([^"]+)"', live) != [url]:
+                errors.append(f'{url}: live canonical mismatch')
+            if live.strip() != html.strip():
+                errors.append(f'{url}: public HTML differs from this deployment')
         except Exception as exc:
             errors.append(f'{url}: {exc}')
 reachable = set()

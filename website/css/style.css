@@ -283,7 +283,7 @@ article.guide p { margin-bottom: 14px; }
 article.guide ul, article.guide ol { margin: 0 0 16px 22px; }
 article.guide li { margin-bottom: 8px; }
 article.guide .lead { font-size: 1.12rem; color: var(--text-muted); margin-top: 14px; }
-article.guide img.inline-shot { max-width: 320px; margin: 20px auto; border-radius: 18px; border: 1px solid var(--outline); box-shadow: var(--shadow); }
+article.guide img.inline-shot { max-width: min(100%, 320px); margin: 20px auto; border-radius: 18px; border: 1px solid var(--outline); box-shadow: var(--shadow); }
 
 .key-takeaway {
   background: var(--surface); border: 1px solid var(--outline);
