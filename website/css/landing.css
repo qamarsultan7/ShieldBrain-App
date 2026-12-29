@@ -144,7 +144,17 @@ h1 svg { position: absolute; width: 96%; left: 1.5%; bottom: -.32em; height: .23
 .platforms .eyebrow { flex: none; color: #a5aba6; }
 .platforms ul { list-style: none; padding: 0; flex: 1; justify-content: space-between; gap: 1rem; }
 .platforms li { gap: .6em; font-size: clamp(.88rem, 1.25vw, 1.125rem); font-weight: 700; letter-spacing: -.025em; }
-.platforms img { width: 1.55em; }
+.platforms li::before {
+  content: "";
+  width: 1.55em;
+  height: 1.55em;
+  background: center / contain no-repeat;
+}
+.platforms .instagram::before { background-image: url("../images/instagram.png"); }
+.platforms .youtube::before { background-image: url("../images/youtube.png"); }
+.platforms .tiktok::before { background-image: url("../images/tiktok.png"); }
+.platforms .facebook::before { background-image: url("../images/facebook.png"); }
+.platforms .snapchat::before { background-image: url("../images/snapchat.png"); }
 
 /* Two readings of the same scroll */
 .paper, .compare { --quiet: #484e49; --rule: #14161436; --accent: #166449; color-scheme: light; color: var(--ink); background: var(--paper); }
